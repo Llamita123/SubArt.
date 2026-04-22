@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obras - SubArt</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">SubArt</a>
+            <div class="img_logo">
+                <a href="index.html"><img src="../img/logo.png"></a>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="explorar.html">Explorar</a>
+            <a href="artistaS.html">Artistas</a>
+        </div>
+    </nav>
+
+    <input id="searchObra" class="search" placeholder="Buscar obra">
+
+    <div class="filters">
+        <select id="filterEstilo">
+            <option value="">Todos los estilos</option>
+            <option value="Impresionismo">Impresionismo</option>
+            <option value="Surrealismo">Surrealismo</option>
+            <option value="Abstracto">Abstracto</option>
+            <option value="Contemporáneo">Contemporáneo</option>
+            <option value="Minimalismo">Minimalismo</option>
+        </select>
+    </div>
+
+    <div class="grid" id="gridObras"></div>
+
+    <script src="../js/datos-subasta.js"></script>
+    <script src="../js/explorar-page.js"></script>
+</body>
+</html>
